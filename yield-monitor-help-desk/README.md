@@ -14,6 +14,11 @@ I built a help desk chatbot for combine yield monitors. A farmer or a dealer sup
 - **Answered with flan-t5-base.** The prompt tells it to use only the context and to answer in a full sentence that includes the numbers from the context. Both models run on a laptop with no GPU, so there is no API key and no question leaves the machine.
 - **Added a check before the answer.** The chatbot gives the same model the 3 chunks and the question and asks, "Does the context contain the answer to the question? yes or no." On a no, it gives the fallback line and never writes an answer. I tried a similarity cutoff and a keyword gate first. Neither could tell the planter question from real ones.
 - **Tagged every answer by hand.** I read each answer against its 3 chunks and tagged it grounded, partially grounded or hallucinated. The table also has a word overlap score, but that score gives a copied sentence 1.00 even when it answers the wrong thing, so the hand tag is the one I trust.
+- **Put a small web page on it.** `app.py` is a Flask page where you type a question and see the 3 chunks, what the check said, and the answer.
+
+![The web page answering a calibration question, then refusing a planter question](images/demo.gif)
+
+*The web page on two questions, one the notes can answer and one they can't.*
 
 ## Results
 
@@ -63,15 +68,21 @@ Next I would add a short heading to each paragraph of the notes, written the way
 ## Run it
 
     pip install -r requirements.txt
+    python app.py
 
-Then open `yield_monitor_help_desk.ipynb` and run all the cells. It builds the chatbot, runs the fallback test and the ten question evaluation, and writes the results to `module15_outputs`. The first run downloads the two models, roughly 1 GB together. After that it runs without the internet.
+Then open http://127.0.0.1:5000 in a browser. The first run downloads the two models, roughly 1 GB together. After that it starts without the internet.
+
+To see how it was built and tested, open `yield_monitor_help_desk.ipynb` and run all the cells. It rebuilds the chatbot, reruns the fallback test and the ten question evaluation, and writes the results to `module15_outputs`.
 
 ## Files
 
 | Path | What it is |
 |---|---|
 | `yield_monitor_help_desk.ipynb` | The capstone notebook as I turned it in, with every output |
+| `helpdesk.py` | The chatbot as plain functions: chunking, retrieval, the check and the answer |
+| `app.py`, `templates`, `static` | The web page |
 | `support_notes` | The six documents |
 | `module15_outputs` | The final settings, the evaluation table, the check comparison, the 101 chunks and a chat transcript |
 | `module14_outputs` | The settings and results from the version before the check, which the notebook starts from |
+| `docs/capstone-report.pdf` | The written report |
 | `images` | The figures on this page |

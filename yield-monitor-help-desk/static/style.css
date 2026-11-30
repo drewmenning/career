@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  font-family: Segoe UI, Arial, sans-serif;
+  color: #111111;
+  background: #ffffff;
+}
+
+header {
+  background: #111111;
+  color: #ffffff;
+  padding: 16px 32px;
+  border-bottom: 4px solid #c0392b;
+}
+
+header h1 {
+  margin: 0 0 6px 0;
+  font-size: 26px;
+}
+
+nav a {
+  color: #ffffff;
+  margin-right: 20px;
+  text-decoration: none;
+  border-bottom: 2px solid #c0392b;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 32px 48px 32px;
+}
+
+h2 {
+  font-size: 16px;
+  margin: 22px 0 6px 0;
+  color: #c0392b;
+}
+
+.lead {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.muted {
+  color: #555555;
+}
+
+.ask {
+  display: flex;
+  gap: 8px;
+  margin: 18px 0 8px 0;
+}
+
+.ask input {
+  flex: 1;
+  font-size: 18px;
+  padding: 10px 12px;
+  border: 2px solid #111111;
+}
+
+button {
+  font-size: 15px;
+  padding: 8px 14px;
+  border: 2px solid #111111;
+  background: #111111;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.examples button {
+  background: #ffffff;
+  color: #111111;
+  margin: 4px 4px 0 0;
+}
+
+.error {
+  color: #c0392b;
+  font-weight: bold;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 15px;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 7px 9px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background: #111111;
+  color: #ffffff;
+}
+
+.id {
+  font-family: Consolas, monospace;
+  font-size: 13px;
+}
+
+.check {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.check.no {
+  color: #c0392b;
+}
+
+.answer {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 12px 14px;
+  border-left: 6px solid #111111;
+  background: #f3f3f3;
+}
+
+.answer.fallback {
+  border-left-color: #c0392b;
+  color: #c0392b;
+}
+
+.counts .tag {
+  margin-right: 10px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 1px solid #111111;
+  white-space: nowrap;
+}
+
+.tag.hallucinated {
+  background: #c0392b;
+  border-color: #c0392b;
+  color: #ffffff;
+}
+
+.tag.partially-grounded {
+  background: #dddddd;
+}

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<p class="lead">The chatbot answers from six support notes I wrote from my software support work at Ag Leader.</p>
+<table>
+  <tr><th>Note</th><th>Words</th><th>What it starts with</th></tr>
+  {% for doc in docs %}
+  <tr>
+    <td class="id">{{ doc.name }}</td>
+    <td>{{ doc.words }}</td>
+    <td>{{ doc.first }}</td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

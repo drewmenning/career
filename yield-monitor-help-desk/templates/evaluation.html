@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<p class="lead">The final evaluation: ten questions, tagged by hand after reading each answer against its 3 chunks.</p>
+<p class="counts">
+  {% for tag, count in counts.items() %}
+  <span class="tag {{ tag|replace(' ', '-') }}">{{ count }} {{ tag }}</span>
+  {% endfor %}
+</p>
+<table>
+  <tr><th>Question</th><th>Top 3 chunk IDs</th><th>Answer</th><th>Score</th><th>Tag</th></tr>
+  {% for row in rows %}
+  <tr>
+    <td>{{ row.query }}</td>
+    <td class="id">{{ row.top_chunk_ids|replace(';', ' ') }}</td>
+    <td>{{ row.answer }}</td>
+    <td>{{ row.score }}</td>
+    <td><span class="tag {{ row.tag|replace(' ', '-') }}">{{ row.tag }}</span></td>
+  </tr>
+  {% endfor %}
+</table>
+{% endblock %}

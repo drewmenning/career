@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ name }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>{{ name }}</h1>
+    <nav>
+      <a href="{{ url_for('home') }}">Help desk</a>
+      <a href="{{ url_for('documents_page') }}">Documents</a>
+      <a href="{{ url_for('evaluation_page') }}">Evaluation</a>
+    </nav>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>
