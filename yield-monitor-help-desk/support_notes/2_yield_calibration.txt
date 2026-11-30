@@ -1,0 +1,21 @@
+Yield calibration.
+
+The flow sensor does not measure bushels directly, so it has to be calibrated against real scale weights. Calibrate once for each crop every season, and again if moisture or test weight changes a lot. Corn and soybeans each need their own calibration because they hit the plate differently.
+
+Before any loads, get the combine ready. Set the header width so it matches the header that is on the machine. An 8 row corn head on 30 inch rows is 20 feet wide, and a 12 row head is 30 feet. A wrong width makes every acre number wrong, and no amount of calibration will cover for it. Check the elevator chain tension and clean the impact plate.
+
+Do the vibration calibration at the start of the season with the separator running and the header empty, before any calibration loads. The combine shakes the sensor even when no grain is flowing, and this step teaches the monitor how much of the reading is only the machine. Run it again if the sensor or the elevator is repaired.
+
+Harvest four to six calibration loads of 3,000 to 6,000 pounds each. Run each load at a different flow rate: full speed, three quarter speed, half speed, and one with a partial swath. That gives the monitor points across the whole range of flow it will see in the field. A calibration made only at full speed will read wrong on the thin spots and the end rows, which is where growers look hardest at the map.
+
+Keep each load separate. Start a new load on the display with the grain tank empty, harvest it, and unload all of it into the cart before starting the next one. Grain left in the tank from the last load ends up weighed with the wrong one.
+
+Weigh each load on a grain cart scale or a certified scale and type the actual weight into the display next to that load. Then run the calibration. The error on each load should come out under 3 percent. A load with a much bigger error than the others is usually a weighing mistake and should be left out. Check that the cart scale was zeroed and that the cart was sitting level when the weight was read.
+
+Loads smaller than 3,000 pounds are a common shortcut and a common cause of bad calibrations. A small load is over before the flow settles, so the starting and stopping make up too much of it.
+
+A clean sensor that still reads 10 percent high or low all day is a calibration problem, not a hardware problem. If the monitor was right in the morning and is off in the afternoon, look at what changed. Grain that dried down several points, a switch from one hybrid to another with a different test weight, or a move from standing corn to down corn can all shift the reading.
+
+Yield from fields harvested before the calibration is not lost. Most displays apply the new calibration to the loads already logged for that crop, so the early fields get corrected too. Tell growers to start logging on the first day and calibrate when they can get to a scale.
+
+Keep the scale tickets. If the season total on the display is checked against the elevator tickets and they are within 2 or 3 percent, the calibration held.

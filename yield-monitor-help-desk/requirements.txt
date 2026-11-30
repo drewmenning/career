@@ -1,0 +1,8 @@
+numpy
+pandas
+torch
+sentence-transformers
+transformers
+matplotlib
+flask
+jupyter

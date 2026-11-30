@@ -1,0 +1,19 @@
+You: How many calibration loads should I run?
+Assistant: Four to six calibration loads of 3,000 to 6,000 pounds each.
+   (score alone 0.62, earlier questions not added, chunks 2_yield_calibration::chunk5, 2_yield_calibration::chunk6, 2_yield_calibration::chunk9)
+
+You: How big should each one be?
+Assistant: 3,000 to 6,000 pounds each
+   (score alone 0.30, earlier questions added, chunks 2_yield_calibration::chunk5, 2_yield_calibration::chunk6, 2_yield_calibration::chunk9)
+
+You: What if one of them is way off from the others?
+Assistant: Keep each load separate.
+   (score alone 0.29, earlier questions added, chunks 2_yield_calibration::chunk5, 2_yield_calibration::chunk6, 2_yield_calibration::chunk7)
+
+You: My moisture reading is stuck on one number. What usually causes that?
+Assistant: sensor chamber is plugged with wet grain or trash, or the small motor that empties the chamber has stopped
+   (score alone 0.71, earlier questions not added, chunks 3_moisture::chunk9, 3_moisture::chunk8, 3_moisture::chunk14)
+
+You: How do I calibrate my planter?
+Assistant: Not enough information in the retrieved context.
+   (score alone 0.56, earlier questions not added, chunks 2_yield_calibration::chunk0, 2_yield_calibration::chunk7, 2_yield_calibration::chunk9)

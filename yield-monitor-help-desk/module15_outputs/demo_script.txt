@@ -1,0 +1,14 @@
+Hi, my name is Drew Menning. This is my Capstone chatbot: Yield Monitor Help Desk.
+
+Domain: Support for combine yield monitors: zero yield, calibration, moisture, exporting data, GPS and speed, flow delay
+Intended user: A farmer or a dealer support person in the middle of harvest
+Pitch: A chatbot that answers yield monitor questions from six support notes and says so when the notes do not have the answer.
+
+Demo plan:
+1) Ask a question that SHOULD be answerable from the documents.
+2) Show the answer and briefly mention it retrieved relevant chunks.
+3) Ask a question that should NOT be answerable from the documents.
+4) Show the fallback: 'Not enough information in the retrieved context.'
+5) Show the evaluation table and summarize groundedness.
+
+Thank you!

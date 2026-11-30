@@ -1,0 +1,19 @@
+Yield reads zero or drops out in part of the field.
+
+When a grower calls and says the yield number went to zero, the first job is to find out what else the display shows at that moment. Yield is built from four readings: grain flow, ground speed, swath width and the header position. If any one of them is zero, yield is zero. Ask what the display shows for each one while the combine is cutting, and the bad reading usually points at the cause.
+
+Start with the header height switch. The monitor only counts area and bushels when the header is down past the stop height setting. If the stop height is set too low, the monitor thinks the header is raised every time the operator lifts it a little for a waterway or a rough spot, and it logs nothing for that stretch. Reset the stop height with the header at normal cutting height. A good check is to raise and lower the header in the yard and watch the logging light on the display turn off and on.
+
+Next check the flow sensor at the top of the clean grain elevator. Grain hits the impact plate and the sensor turns that force into a flow reading. A loose or unplugged cable gives a flat zero. A plate caked with mud or wet residue gives low readings instead of zero. The cable runs up the side of the elevator, and it gets pinched or rubbed through where it passes the hinge on the elevator door.
+
+The elevator speed sensor is part of the flow reading. The monitor needs to know how fast the elevator paddles are moving to turn the force on the plate into pounds per second. If elevator speed reads zero while the separator is running, the sensor is out of adjustment or unplugged, and flow will read zero even when grain is pouring into the tank.
+
+Then check ground speed. If the display shows zero miles per hour while the combine is moving, the speed source is wrong or the GPS signal dropped, and yield cannot be calculated without speed. The GPS note has the steps for that.
+
+Last, look at the swath width. If automatic swath control cut the swath down to zero rows on ground that was already harvested, the monitor is working as designed and no yield is logged there. This is the most common false alarm. The grower sees blank strips on the map at point rows and thinks data was lost, when the combine was only crossing ground that was already cut.
+
+Low readings are a different problem from zero readings. If yield reads low all day but never drops out, the cause is usually calibration, a dirty impact plate or a worn elevator chain that lets the paddles sag. Paddles that sag throw grain lower on the plate, and the reading drifts down over the season. Tighten the chain to the combine maker's spec and calibrate again.
+
+If yield only drops out for a second or two at a time, look at the connectors before the sensors. A connector that has filled with dust will lose contact when the machine shakes. Unplug it, blow it out, and plug it back in until it clicks.
+
+Write down what the display showed and what fixed it. The same combine tends to have the same problem again the next fall.

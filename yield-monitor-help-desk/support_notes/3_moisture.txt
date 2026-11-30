@@ -1,0 +1,21 @@
+Moisture and dry bushels.
+
+The moisture sensor sits on the side of the clean grain elevator and reads a sample of grain as it passes. Check it against a hand tester or the reading from the grain elevator in town a few times for each crop, and enter an offset if it is off by more than half a point. Take the comparison sample from the same load the sensor read, not from the bin.
+
+Yield is reported in dry bushels, so the monitor shrinks wet grain down to the standard moisture, 15 percent for corn and 13 percent for soybeans. If the moisture reading is wrong, the dry yield is wrong even when the weight is right.
+
+The shrink math is simple. Dry weight equals wet weight times 100 minus the actual moisture, divided by 100 minus the standard moisture. A 10,000 pound load of corn at 20 percent moisture is 10,000 times 80 divided by 85, which is 9,412 pounds of dry corn. At 56 pounds per bushel that is 168 dry bushels. The same load counted wet would be 179 bushels, so a grower who compares wet bushels from the cart to dry bushels on the display will think the monitor is 6 percent low.
+
+Test weight is the other number in that math. The monitor uses the standard weights, 56 pounds per bushel for corn and 60 for soybeans, because that is how grain is sold. Light test weight corn does not change the bushels paid. It only means the bushels take up more room in the tank.
+
+A moisture reading that sticks on one number usually means the sensor chamber is plugged with wet grain or trash, or the small motor that empties the chamber has stopped. Clean the chamber and watch whether the reading starts to move again. If the reading sits at zero, check whether the monitor is set to use the sensor or a manual moisture. With manual moisture turned on, every load gets the one number that was typed in.
+
+Grain that comes in drier than the standard is not shrunk. Whether it gets adjusted upward is a setting on the display, and it should match how the buyer pays. Most buyers do not pay extra for soybeans at 10 percent, so most growers leave that setting off.
+
+Moisture swings across a field are normal. Low ground and late planted strips run wetter. Do not chase every swing with a new offset. Set the offset from several samples, not one.
+
+Temperature has an effect too. Grain that is very cold in the morning and warm by afternoon can read a little differently at the same true moisture. If the morning check and the afternoon check disagree by a few tenths, that is the reason, and it is not worth a new offset.
+
+Very wet corn, above about 30 percent, is hard on every moisture sensor. The readings get less accurate up there, and the elevator's tester and the combine will disagree more. Tell the grower so they do not spend a morning chasing a point of difference at 32 percent that will be gone when the corn is at 22.
+
+The moisture map is worth keeping along with the yield map. Wet spots that show up in the same place every year usually mark drainage problems.

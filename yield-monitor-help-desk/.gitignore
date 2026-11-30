@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+capstone_repo_template/
+module15_outputs/github_template/
+m15-fallback-check.png

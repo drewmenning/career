@@ -1,0 +1,11 @@
+query,top_chunk_ids,answer,score,tag,check
+My yield monitor is showing zero bushels on half the field. What should I check first?,1_yield_reads_zero::chunk2;1_yield_reads_zero::chunk1;1_yield_reads_zero::chunk17,header height switch,1.0,grounded,yes
+How many calibration loads should I run and how big should each one be?,2_yield_calibration::chunk6;2_yield_calibration::chunk5;2_yield_calibration::chunk9,"Four to six calibration loads of 3,000 to 6,000 pounds each.",1.0,grounded,yes
+"How many dry bushels is a 10,000 pound load of corn at 20 percent moisture?",3_moisture::chunk5;3_moisture::chunk4;3_moisture::chunk6,"9,412 pounds",1.0,partially grounded,yes
+The low spot on my map has a zigzag edge. What setting is off?,6_flow_delay_and_maps::chunk3;5_gps_and_speed::chunk4;4_exporting_data::chunk13,Not enough information in the retrieved context.,0.0,hallucinated,no
+The display will not see my USB drive. What should I try?,4_exporting_data::chunk3;4_exporting_data::chunk2;4_exporting_data::chunk1,Getting data off the display. Export all of the logged data instead of single fields so nothing gets left behind. The display writes one file for each export with the date in the name.,1.0,partially grounded,yes
+How often should I export my yield data during harvest?,2_yield_calibration::chunk16;4_exporting_data::chunk7;6_flow_delay_and_maps::chunk15,Not enough information in the retrieved context.,0.0,grounded,no
+The stripes on my yield map follow the combine passes. Is that the field or the machine?,6_flow_delay_and_maps::chunk12;4_exporting_data::chunk13;6_flow_delay_and_maps::chunk13,The machine.,1.0,grounded,yes
+How long does grain take to get from the header to the flow sensor?,6_flow_delay_and_maps::chunk0;6_flow_delay_and_maps::chunk9;6_flow_delay_and_maps::chunk8,10 to 15 seconds,1.0,grounded,yes
+How much does a new flow sensor cost?,2_yield_calibration::chunk12;2_yield_calibration::chunk6;6_flow_delay_and_maps::chunk0,Not enough information in the retrieved context.,0.0,grounded,no
+How do I calibrate my planter?,2_yield_calibration::chunk0;2_yield_calibration::chunk7;2_yield_calibration::chunk9,Not enough information in the retrieved context.,0.0,grounded,no

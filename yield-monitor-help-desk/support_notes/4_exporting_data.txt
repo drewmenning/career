@@ -1,0 +1,19 @@
+Getting data off the display.
+
+Yield data is stored on the display by grower, farm and field. To move it to a computer, put a USB drive in the display, open the data transfer screen, and choose export. Export all of the logged data instead of single fields so nothing gets left behind. The display writes one file for each export with the date in the name.
+
+Use a USB drive that is 32 gigabytes or smaller and formatted FAT32. Many displays will not see a larger drive or one formatted another way, and the export button stays gray. If the display does not show the drive, try a different one before anything else. Do not pull the drive out until the display says the export is finished, or the file can be cut off partway.
+
+On the computer, open the desktop mapping software and import the file from the USB drive. The software sorts the data back into grower, farm and field and draws the yield map. Copy the export file to a folder on the computer too, and leave it there. The file is the backup. The maps can always be rebuilt from it, but the file cannot be rebuilt from a printed map.
+
+Export at the end of every day, or at least every week during harvest. A display that fails in the cab takes every field that was not exported with it. Displays get stepped on, dropped and left in a cab that goes below zero, and the growers who lose a season of data are almost always the ones who planned to export after harvest.
+
+Before making maps, check that the field names match between the planter files and the combine files, or the same field shows up twice under two spellings. North 80 and N80 are two fields to the software. It is easier to fix the names on the display before harvest than to merge fields afterward.
+
+Points with zero yield at headland turns and at the start of a pass can be filtered out in the software. They are not errors in the monitor. The same goes for a few very high points where the combine slowed down with a full feeder house. Most mapping software has a filter that drops points outside a low and a high limit, and the default limits are fine for most fields.
+
+If a field was harvested with two combines, export both displays and import both files. The software puts the passes together into one map. The two monitors need to be calibrated against the same scale, or the map will show stripes where one combine reads higher than the other. Those stripes follow the passes, which is how to tell them apart from a real difference in the field.
+
+When a grower wants to send data to an agronomist or a seed dealer, send the export file, not a picture of the map. The file has every point with its yield, moisture and position, and the other person can open it in their own software.
+
+At the end of the season, export one last time, copy the files to a second place such as an external drive, and only then clear the display for next year. Clearing old seasons off the display keeps it fast, but it cannot be undone.

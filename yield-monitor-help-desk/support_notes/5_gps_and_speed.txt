@@ -1,0 +1,19 @@
+GPS and ground speed.
+
+The yield monitor needs GPS for two things. It uses the position to put each reading on the map, and on most combines it uses GPS for ground speed. Without speed there is no area, and without area there is no bushels per acre.
+
+If the display shows no GPS, start at the antenna. Check that the cable is tight at both ends and has not been pinched in the cab door. The antenna should sit on the centerline of the cab roof with a clear view of the sky. An antenna that got moved behind a beacon light or under the edge of the grain tank extension will lose signal on and off all day.
+
+Signal can also drop along tree lines and next to tall buildings, because they block part of the sky. This is normal. The map will have a gap or a few scattered points on that side of the field. If it happens in the open, look at the antenna and cable again.
+
+Check the differential source. Most combines use the free WAAS correction, which is good to a few feet and is plenty for yield mapping. If the display says GPS but not differential, the position can wander by 10 feet or more and passes will overlap on the map. It usually comes back on its own in a few minutes. A paid correction signal is only needed for steering, not for yield.
+
+The antenna offsets tell the monitor where the header is compared to the antenna. Measure the distance from the antenna forward to the cutter bar or the snouts and enter it. If it is left at zero, every point is logged several feet behind where the crop was cut, and passes in opposite directions will not line up on the map.
+
+Ground speed has a backup. If the combine has a wheel speed sensor or a radar, the monitor can be set to use it when GPS drops. Calibrate the wheel sensor by driving a measured 400 feet and letting the display count pulses. Wheel speed reads high when the tires slip in mud, so GPS should be the first choice and the wheel sensor the backup.
+
+Speed changes how much ground the combine covers, and it helps to know the numbers. At 4 miles per hour with a 30 foot header, a combine covers about 14.5 acres an hour. If the display shows much more or less than that for a 12 row head, the header width or the speed source is wrong.
+
+A speed reading that jumps around while the combine is driving steady points to a weak GPS signal. A speed reading that is steady but wrong points to the wheel sensor calibration. Asking which one it is saves a trip to the field.
+
+Speed also matters for yield quality. When the operator slows down hard or speeds up fast, grain flow takes several seconds to catch up, and the yield for that stretch reads too high or too low. That is where the odd spikes on a map come from. They are real readings, taken while the machine was changing speed, and the map filter is the place to deal with them.

@@ -1,0 +1,14 @@
+{
+  "project": "Yield Monitor Help Desk",
+  "doc_folder": "support_notes",
+  "chunking": "whole sentences up to 300 characters, one sentence of overlap, note title on every chunk",
+  "chunk_size": 300,
+  "overlap_sentences": 1,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "answer_model": "google/flan-t5-base",
+  "retrieval_k": 3,
+  "cutoff": null,
+  "prompt_template": "V3",
+  "answer_check": true,
+  "memory_cutoff": 0.45
+}

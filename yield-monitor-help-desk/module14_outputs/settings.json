@@ -1,0 +1,13 @@
+{
+  "CHUNK_SIZE": 300,
+  "OVERLAP": 1,
+  "chunking": "whole sentences up to 300 characters, one sentence of overlap, note title on every chunk",
+  "USE_MINILM": true,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "generator_model": "distilgpt2",
+  "answer_model": "google/flan-t5-base",
+  "retrieval_k": 3,
+  "cutoff": null,
+  "memory_cutoff": 0.45,
+  "prompt_version": "V3"
+}

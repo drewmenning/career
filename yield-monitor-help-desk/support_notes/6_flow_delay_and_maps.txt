@@ -1,0 +1,19 @@
+Flow delay and reading the yield map.
+
+Grain that is cut at the header does not reach the flow sensor right away. It has to go through the feeder house, the rotor, the cleaning shoe and up the clean grain elevator. That trip takes about 10 to 15 seconds on most combines. The monitor handles this with a setting called flow delay. It takes the flow it measures now and places it on the map where the combine was that many seconds ago.
+
+If the flow delay is wrong, the yield is put in the wrong spot along the pass. The total for the field stays right, because every bushel still gets counted, but the map is smeared. The sign is a zigzag edge on anything that crosses the passes. A wet spot or a waterway should show up as a clean shape. With a bad delay, its edges shift one way on the passes going north and the other way on the passes going south.
+
+To check the delay, find a place where the crop changes all at once, such as the edge of a drowned out spot. Look at whether the low yield starts at the same line on passes in both directions. If the low area starts late on every pass, the delay is too short, so add a second or two. If it starts early, the delay is too long.
+
+There are two more delays, one for the start of a pass and one for the end. When the header drops into the crop, the elevator is empty and flow ramps up over several seconds. The start of pass delay tells the monitor to wait before it logs, so the ramp up is not mapped as a low yield strip. The end of pass delay keeps logging for a few seconds after the header lifts, so the grain still in the machine gets counted. Four seconds is a common setting for each, and most growers never need to change them.
+
+Low yield at the headlands is normal even with the delays set right. End rows get driven on, they are planted across the passes, and the combine is speeding up or slowing down there.
+
+Reading the map takes some care. Change the legend before deciding the field has a problem. A legend with ten colors spread over a narrow range makes a 5 bushel difference look like a disaster. Set the ranges so each color covers the same share of the field, or use the same legend for every field so they can be compared.
+
+Stripes that follow the passes are from the machine, not the soil. A stripe every other pass means something changes with direction, usually the flow delay or a side hill. A stripe that covers one combine's passes in a field cut by two combines means the two monitors were calibrated differently.
+
+Patterns that cut across the passes are from the field. Old fence lines, tile lines, sand ridges and wet holes all show up, and they show up in the same place year after year. Those are the patterns worth showing an agronomist.
+
+One year of yield data is a snapshot. Three or more years laid on top of each other show which parts of a field are always good, always poor, or only poor in a wet year.

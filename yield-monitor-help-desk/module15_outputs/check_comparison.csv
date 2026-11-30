@@ -1,0 +1,21 @@
+query,setup,answer,tag
+My yield monitor is showing zero bushels on half the field. What should I check first?,no check,header height switch,grounded
+My yield monitor is showing zero bushels on half the field. What should I check first?,final,header height switch,grounded
+How many calibration loads should I run and how big should each one be?,no check,"Four to six calibration loads of 3,000 to 6,000 pounds each.",grounded
+How many calibration loads should I run and how big should each one be?,final,"Four to six calibration loads of 3,000 to 6,000 pounds each.",grounded
+"How many dry bushels is a 10,000 pound load of corn at 20 percent moisture?",no check,"9,412 pounds",partially grounded
+"How many dry bushels is a 10,000 pound load of corn at 20 percent moisture?",final,"9,412 pounds",partially grounded
+The low spot on my map has a zigzag edge. What setting is off?,no check,Flow delay,grounded
+The low spot on my map has a zigzag edge. What setting is off?,final,Not enough information in the retrieved context.,hallucinated
+The display will not see my USB drive. What should I try?,no check,Getting data off the display. Export all of the logged data instead of single fields so nothing gets left behind. The display writes one file for each export with the date in the name.,partially grounded
+The display will not see my USB drive. What should I try?,final,Getting data off the display. Export all of the logged data instead of single fields so nothing gets left behind. The display writes one file for each export with the date in the name.,partially grounded
+How often should I export my yield data during harvest?,no check,After harvest.,hallucinated
+How often should I export my yield data during harvest?,final,Not enough information in the retrieved context.,grounded
+The stripes on my yield map follow the combine passes. Is that the field or the machine?,no check,The machine.,grounded
+The stripes on my yield map follow the combine passes. Is that the field or the machine?,final,The machine.,grounded
+How long does grain take to get from the header to the flow sensor?,no check,10 to 15 seconds,grounded
+How long does grain take to get from the header to the flow sensor?,final,10 to 15 seconds,grounded
+How much does a new flow sensor cost?,no check,Not enough information,grounded
+How much does a new flow sensor cost?,final,Not enough information in the retrieved context.,grounded
+How do I calibrate my planter?,no check,Weigh each load on a grain cart scale or a certified scale and type the actual weight into the display next to that load.,hallucinated
+How do I calibrate my planter?,final,Not enough information in the retrieved context.,grounded
