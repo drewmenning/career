@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}Spray Window{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('home') }}">Spray Window</a>
+        <a href="{{ url_for('new_field') }}">Add a field</a>
+    </nav>
+    {% block content %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}{{ heading }}{% endblock %}
+{% block content %}
+<h1>{{ heading }}</h1>
+{% for error in errors %}
+<p class="error">{{ error }}</p>
+{% endfor %}
+<form method="post">
+    <label>Field name <input type="text" name="name" value="{{ field.name }}"></label>
+    <label>Latitude <input type="text" name="latitude" value="{{ field.latitude }}"></label>
+    <label>Longitude <input type="text" name="longitude" value="{{ field.longitude }}"></label>
+    <h2>Spray limits</h2>
+    <label>Highest wind speed (mph) <input type="text" name="max_wind" value="{{ field.max_wind }}"></label>
+    <label>Lowest temperature (F) <input type="text" name="min_temp" value="{{ field.min_temp }}"></label>
+    <label>Highest temperature (F) <input type="text" name="max_temp" value="{{ field.max_temp }}"></label>
+    <label>Highest chance of rain (%) <input type="text" name="max_rain" value="{{ field.max_rain }}"></label>
+    <h2>Spray hours</h2>
+    <p>Hours outside these are never marked good. They use a 24-hour clock, so 20 is 8 PM.</p>
+    <label>Earliest spray hour (0 to 23) <input type="text" name="start_hour" value="{{ field.start_hour }}"></label>
+    <label>Latest spray hour (0 to 23) <input type="text" name="end_hour" value="{{ field.end_hour }}"></label>
+    <button type="submit">Save field</button>
+</form>
+{% endblock %}

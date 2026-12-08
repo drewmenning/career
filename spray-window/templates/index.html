@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Spray Window</h1>
+<p>Pick a field to see which hours of the forecast are good for spraying.</p>
+{% if fields %}
+<table>
+    <tr>
+        <th>Field</th>
+        <th>Latitude</th>
+        <th>Longitude</th>
+        <th>Wind limit (mph)</th>
+        <th>Temperature range (F)</th>
+        <th>Rain limit (%)</th>
+        <th>Spray hours</th>
+    </tr>
+    {% for field in fields %}
+    <tr>
+        <td><a href="{{ url_for('field_page', field_id=field.id) }}">{{ field.name }}</a></td>
+        <td>{{ field.latitude }}</td>
+        <td>{{ field.longitude }}</td>
+        <td>{{ '%g' % field.max_wind }}</td>
+        <td>{{ '%g' % field.min_temp }} to {{ '%g' % field.max_temp }}</td>
+        <td>{{ '%g' % field.max_rain }}</td>
+        <td>{{ field.start_hour | am_pm }} to {{ field.end_hour | am_pm }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>There are no fields yet. <a href="{{ url_for('new_field') }}">Add one</a> to get started.</p>
+{% endif %}
+{% endblock %}

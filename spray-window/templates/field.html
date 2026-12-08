@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block title %}{{ field.name }}{% endblock %}
+{% block content %}
+<h1>{{ field.name }}</h1>
+<p>
+    Latitude {{ field.latitude }}, longitude {{ field.longitude }}.
+    An hour is good when the wind is {{ '%g' % field.max_wind }} mph or less,
+    the temperature is from {{ '%g' % field.min_temp }} to {{ '%g' % field.max_temp }} F
+    and the chance of rain is {{ '%g' % field.max_rain }}% or less.
+    Only the hours from {{ field.start_hour | am_pm }} to {{ field.end_hour | am_pm }} count.
+</p>
+<p>
+    <a href="{{ url_for('edit_field', field_id=field.id) }}">Edit this field and its limits</a>
+</p>
+<form method="post" action="{{ url_for('delete_field', field_id=field.id) }}">
+    <button type="submit">Delete this field</button>
+</form>
+
+{% for error in errors %}
+<p class="error">{{ error }}</p>
+{% endfor %}
+
+<h2>Forecast</h2>
+{% if chart %}
+{% if not live %}
+<p class="error">The weather service couldn't be reached, so this is the last forecast that was saved for this field.</p>
+{% endif %}
+<table>
+    <tr>
+        <th>Day</th>
+        <th>Good hours</th>
+    </tr>
+    {% for day in days %}
+    <tr>
+        <td>{{ day.date }}</td>
+        <td>{{ day.good_hours }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{{ chart | safe }}
+<table>
+    <tr>
+        <th>Hour</th>
+        <th>Wind (mph)</th>
+        <th>Temperature (F)</th>
+        <th>Chance of rain (%)</th>
+        <th>Good to spray</th>
+    </tr>
+    {% for row in rows %}
+    <tr{% if row.good %} class="good"{% endif %}>
+        <td>{{ row.time }}</td>
+        <td>{{ row.wind }}</td>
+        <td>{{ row.temp }}</td>
+        <td>{{ '%g' % row.rain }}</td>
+        <td>{{ 'Yes' if row.good else 'No' }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>The weather service couldn't be reached and there is no forecast saved for this field yet.</p>
+{% endif %}
+
+<h2>Spray log</h2>
+<form method="post" action="{{ url_for('add_spray', field_id=field.id) }}">
+    <label>Date <input type="date" name="spray_date"></label>
+    <label>Product <input type="text" name="product"></label>
+    <button type="submit">Add to log</button>
+</form>
+{% if sprays %}
+<table>
+    <tr>
+        <th>Date</th>
+        <th>Product</th>
+    </tr>
+    {% for spray in sprays %}
+    <tr>
+        <td>{{ spray.spray_date }}</td>
+        <td>{{ spray.product }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% else %}
+<p>Nothing has been logged for this field yet.</p>
+{% endif %}
+{% endblock %}
