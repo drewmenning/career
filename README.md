@@ -15,9 +15,11 @@ Everything I built for the AAS in Artificial Intelligence in IT at DMACC (Des Mo
 | 9 | [ai4i-predictive-maintenance](ai4i-predictive-maintenance/) | Capstone, AAI 201 Machine Learning | Machine failure prediction on AI4I 2020 with gradient boosting, threshold tuning and a fairness check | Apr 2026 |
 | 10 | [iowa-county-crop-ops](iowa-county-crop-ops/) | Outside class | Iowa county corn and soybean estimates joined to climate-division weather in a SQLite star schema, with six SQL queries, a Plotly dashboard, a Power BI report and a memo for a grain elevator manager | Oct 2026 |
 | 11 | [yield-monitor-help-desk](yield-monitor-help-desk/) | Capstone, AAI 302 Natural Language Processing | A retrieval-augmented help desk chatbot for combine yield monitors that answers from six support notes, says when the notes don't have the answer, and runs on a laptop with a small Flask page | Nov 2026 |
+| 12 | [spray-window](spray-window/) | Final project, CIS 289 Python | A Flask app that shows which hours of the next three days are good for spraying a field, from the Open-Meteo forecast and each field's own limits, with a SQLite database, a Plotly chart and 61 unit tests that run with no internet | Dec 2026 |
+| 13 | [readmission-call-list](readmission-call-list/) | Semester project, AAI 301 Data-Centric AI | A 30-day readmission model for diabetic patients where the work was the data: patients who died labeled "not readmitted," a leak I caused and fixed, results by patient group, stress tests and a monitoring plan | Dec 2026 |
 
-If you only look at one, start with a capstone: [yield-monitor-help-desk](yield-monitor-help-desk/) for NLP and retrieval, or [ai4i-predictive-maintenance](ai4i-predictive-maintenance/) for machine learning. If you want to see SQL, open [iowa-county-crop-ops](iowa-county-crop-ops/).
+If you only look at one, start with a capstone: [yield-monitor-help-desk](yield-monitor-help-desk/) for NLP and retrieval, or [ai4i-predictive-maintenance](ai4i-predictive-maintenance/) for machine learning. If you want to see SQL, open [iowa-county-crop-ops](iowa-county-crop-ops/). For a small web app with unit tests, open [spray-window](spray-window/). For data quality work, open [readmission-call-list](readmission-call-list/).
 
 ## Current term
 
-Fall 2026 (AAI 301 Data-Centric AI, AAI 302 Natural Language Processing, CIS 289 Python) ends in December. The AAI 302 capstone is folder 11. The rest of the term's work lives on my own machine until grades are in, and then it gets folders here.
+Fall 2026 (AAI 301 Data-Centric AI, AAI 302 Natural Language Processing, CIS 289 Python) ends in December. Its three final projects are folders 11, 12 and 13. The weekly assignments from the term are still on my own machine.
