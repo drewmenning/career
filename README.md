@@ -1,6 +1,6 @@
 # Coursework and projects
 
-Everything I built for the AAS in Artificial Intelligence in IT at DMACC (Des Moines Area Community College, graduating May 2027), plus one project built outside class, one folder each, in the order I built them. Each folder has its own README with the results. Until October 2026 each folder was its own repository; they were brought in here with their full commit history, so `git log -- <folder>` still shows how each one was built.
+Everything I built for the AAS in Artificial Intelligence in IT at DMACC (Des Moines Area Community College, graduating May 2027), plus one project built outside class, one folder each, in the order I built them. Each folder has its own README with the results. Until October 2026 each folder was its own repository; they were brought in here with their full commit history, so each folder's commits still show how it was built.
 
 | # | Folder | Module | What it covers | Month |
 |---|---|---|---|---|
