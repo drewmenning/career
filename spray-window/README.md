@@ -19,7 +19,7 @@ I built a Flask app that shows which hours of the next three days are good for s
 
 ![A walk through the app: the home page, a field page, changing the spray hours and the spray log](images/walkthrough.gif)
 
-*A walk through the app on a live forecast from December 7, 2026. When I set the sample field to mornings only, its good hours drop from 13 to 3.*
+*A walk through the app on a live forecast from December 9, 2026. When I set the sample field to mornings only, its good hours drop from 14 to 4.*
 
 ## Tests
 
@@ -41,7 +41,7 @@ I built a Flask app that shows which hours of the next three days are good for s
 - **A rule can pass every number and still be wrong.** My first idea of a good hour only checked the weather. On the forecast I saved for Ames it found 11 good hours, and 9 of them were at 5 PM or later or in the middle of the night. Nobody plans a spray job for 2 AM, so each field has spray hours now.
 - **Passing things in makes the tests easy.** The forecast service gets its weather source handed to it, so I could give it a saved file in place of the API. I wrote the tests as I built each part and didn't save them for the end.
 - **The API will be down sometime.** So the page keeps the last forecast it saved and tells you when it is showing a saved one.
-- **Odd input finds real bugs.** A very long field number in the address used to crash SQLite with an overflow error. I fixed it and wrote a test for it.
+- **Odd input finds real bugs.** A very long field number in the address used to crash the page, because the number is too big for SQLite. I fixed it and wrote a test for it.
 
 Next I would put two fields side by side, so I could compare the same day on both.
 
